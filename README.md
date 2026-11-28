@@ -1,27 +1,20 @@
-# Aya Chafi - AI Engineer
+# Aya Chafi
 
-Building intelligent systems at the intersection of LLMs, applied AI, and regulated environments.
+**Reliability and security of LLM agents.** PhD student at UQAT (Québec, Canada) · Master's in Applied Mathematics & Computer Science, Université de Lille.
 
-Based in Montreal, QC | Open to junior AI/ML engineering roles
+I study how AI systems fail silently, and how to catch it with deliberate, pre-planned tests.
 
----
+## Featured work
 
-## What I build
+- **[agent-security-lab](https://github.com/chafiaya920-del/agent-security-lab)** — a tool-using email agent built from scratch, attacked with an indirect prompt injection. Attack success **11/45 (24%) → 0/45** with an allowlist or a reviewer model, with no loss on the legitimate task (15/15). Plan committed before each run; exact 95% confidence intervals.
+- **Paper under review (2026)** — *Silent Ray-Tracing Biases in Underground Mine Propagation Prediction* (A. Chafi, N. Hakem, N. Kandil): three default settings of a GPU ray-tracing simulator change predictions without warning; a four-step verification protocol.
+- **[Agent](https://github.com/chafiaya920-del/Agent)** — LangGraph agent with RAG, web search, persistent memory and image analysis.
 
-- **LLM pipelines** - RAG systems, document intelligence, semantic search
-- **AI agents** - autonomous research agents, tool-use, persistent memory
-- **Compliance AI** - KYC/AML automation, anomaly detection, identity verification
+## Background
 
-## Stack
+- **KYC document AI** (Union Financière de France, Master's final project): prototype for 90+ document types with OCR, RAG and GPT-4o, plus a verification layer (GPT-4o Vision second pass, MRZ checks against ICAO rules).
+- **GPU simulation** (UQAT): pipeline from 3D LiDAR scans to Sionna RT ray tracing, compared with field measurements.
 
-`Python` `LangChain` `LangGraph` `Groq` `GPT-4o` `Azure AI` `ChromaDB` `Transformers` `Docker` `MLOps`
+`Python` `PyTorch / Hugging Face` `LangChain` `LangGraph` `GPT-4o` `Azure AI` `Sionna RT` `SciPy` `Docker`
 
-## Currently
-
-- PhD candidate in AI & Network Intelligence at UQAT, Canada
-- Building autonomous AI agents and LLM pipelines
-- Interested in: **AI safety**, robustness, trustworthy ML in high-stakes environments
-
----
-
-chafiaya920@gmail.com
+📫 Aya.Chafi@uqat.ca · [LinkedIn](https://www.linkedin.com/in/aya-chafi)
